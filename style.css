@@ -3,7 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
-    
+    background-color: aqua;
 }
  header .navbar {
     z-index: 100;
@@ -30,42 +30,106 @@
     text-decoration: none;
     list-style: none;
  }
+
+ #home {
+   text-align: center;
+ }
         
  #home .home-text {
     text-align: center;
     margin: 10px;
-    margin-top: 80px;
+    margin: 80px 0;
 
  }
- #home .
+ #home .home-text .logo {
+   margin-bottom: 15px;
+ }
+ 
+#home .home-text .welcome {
+   text-align: center;
+   margin-bottom: 10px;
+}
+
+#home .home-text h1 {
+   margin-bottom: 10px;
+}
+
  #home .home-text .profil {
     height: 200px;
-
+    margin: 10px 0;
  }
+   #home .home-text p {
+      text-align: justify;
+
+   }
+ 
 #about {
-    margin-top: 50px;
     text-align: center;
     
 }
+
+#about .subtitle {
+   margin-bottom: 20px;
+}
+
+#about .title {
+   margin-bottom: 15px;
+}
+
+
+#about .about-box h3 {
+   margin-bottom: 10px;
+}
+
 
 #education {
 margin-top: 50px;
 text-align: center;
 }
 
+#education .subtitle {
+   margin-bottom: 10px;
+}
+
+
+#education .title {
+   margin-bottom: 15px;
+}
+
+#education h3 {
+   margin: 10px 0;
+}
+
+
 #skills {
     margin-top: 50px;
     text-align: center;
 }
 
+#skills .subtitle {
+   margin-bottom: 10px;
+}
+
+#skills .skills-container .skill-card h3 {
+   margin: 10px 0;
+}
 
 #projects {
 margin: 50px 0;
 text-align: center;
 }
 
+#projects .subtitle {
+   margin-bottom: 10px;
+}
+
+#projects .title {
+   margin-bottom: 10px;
+} 
+
 #projects .projects-container .project-card .proc .gambar-project {
-   width: 200px;  
+   width: 200px; 
+   margin: 20px 0; 
 }
 
 
