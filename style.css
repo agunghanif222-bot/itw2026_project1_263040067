@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
  header .navbar {
     z-index: 100;
@@ -50,16 +51,16 @@ margin: 50px 0;
 text-align: center;
 }
 
+#projects .projects-container .project-card .proc .gambar-project {
+   width: 200px;  
+}
+
+
 #contact {
 margin: 50px 0;
 text-align: center;
 }
 
-
-#projects .projects-container .project-card .proc .gambar-project {
-    width: 50px;
-    margin: 50px 0;
-}
 
  #masage {
    width: 100%;
