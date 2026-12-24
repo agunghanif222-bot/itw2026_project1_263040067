@@ -60,3 +60,8 @@ text-align: center;
     width: 50px;
     margin: 50px 0;
 }
+
+ #masage {
+   width: 100%;
+   max-width: 500px;
+}
